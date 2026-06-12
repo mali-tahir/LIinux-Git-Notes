@@ -1,4 +1,4 @@
-# LIinux-Git-Notes
+# Linux-Git-Notes
   Linux Basics
 What is Linux?
 
@@ -32,14 +32,14 @@ touch file.txt
 Delete file or folder
 rm file.txt
 rm -rf folder_name
-📄 Viewing files
+Viewing files
 cat file.txt
 nano file.txt
 less file.txt
 cat → quickly view file
 nano → edit file
 less → scroll file
-⚙️ System commands
+ System commands
 whoami
 uname -a
 top
