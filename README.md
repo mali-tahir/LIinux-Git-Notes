@@ -3,13 +3,13 @@
 What is Linux?
 
 Linux is an operating system used mostly in servers, cloud systems, and DevOps work.
-If you want to work in DevOps, Linux is a must.
+If we want to work in DevOps, Linux is a must.
 
 📁 Basic File & Folder Commands
 Where am I right now?
 pwd
 
-Shows your current location in the system.
+Shows our current location in the system.
 
 See files in a folder
 ls
@@ -70,7 +70,7 @@ Git Basics
 What is Git?
 
 Git is a tool that tracks changes in your code.
-So you don’t lose history and can go back anytime.
+So we don’t lose history and can go back anytime.
 
 What is GitHub?
 
